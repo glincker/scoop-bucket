@@ -1,16 +1,16 @@
 {
-    "version": "1.5.14",
+    "version": "1.5.15",
     "description": "Command line client for Levelrail, a self-hosted deployment platform",
     "homepage": "https://levelrail.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/glincker/levelrail/releases/download/v1.5.14/levelrail-cli-windows-amd64.exe#/levelrail-cli.exe",
-            "hash": "f038f7f34301309637d631c05034ccf00aa4c04cf90044a0addf1953f776b82c"
+            "url": "https://github.com/glincker/levelrail/releases/download/v1.5.15/levelrail-cli-windows-amd64.exe#/levelrail-cli.exe",
+            "hash": "87e020450adbf44e75c5a3bdf59a522bfaf36b617a7b081a5690f04e2d90765c"
         },
         "arm64": {
-            "url": "https://github.com/glincker/levelrail/releases/download/v1.5.14/levelrail-cli-windows-arm64.exe#/levelrail-cli.exe",
-            "hash": "75276add5269252779d478bf7cb4700cef1885a5dc8790b300cbb886e041145d"
+            "url": "https://github.com/glincker/levelrail/releases/download/v1.5.15/levelrail-cli-windows-arm64.exe#/levelrail-cli.exe",
+            "hash": "59a9c92188894f9ffced046e70aad3ffcddffa530c5e386daab7a4d3ea10aabd"
         }
     },
     "bin": "levelrail-cli.exe",
